@@ -1,0 +1,112 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background: radial-gradient(circle at top, #0f2027, #000);
+    overflow: hidden;
+    font-family: Arial;
+}
+
+/* لوجو */
+.logo {
+    position: absolute;
+    top: 20px;
+    left: 25px;
+    font-size: 26px;
+    color: gold;
+    font-weight: bold;
+    text-shadow: 0 0 10px gold, 0 0 30px gold;
+}
+
+/* الكارت الرئيسي */
+.card {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    
+    width: 420px;
+    height: 420px;
+
+    background: rgba(255,255,255,0.05);
+    border-radius: 25px;
+    backdrop-filter: blur(15px);
+
+    box-shadow: 
+        0 0 40px rgba(255,215,0,0.3),
+        inset 0 0 20px rgba(255,255,255,0.1);
+
+    overflow: hidden;
+}
+
+/* تأثير ضوء متحرك */
+.glow {
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, gold, transparent);
+    top: -50px;
+    left: -50px;
+    filter: blur(60px);
+    animation: move 6s infinite alternate;
+}
+
+@keyframes move {
+    from {
+        transform: translate(0,0);
+    }
+    to {
+        transform: translate(150px,150px);
+    }
+}
+
+/* دوائر */
+.circle {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(50px);
+}
+
+.c1 {
+    width: 200px;
+    height: 200px;
+    background: #00ffcc;
+    bottom: -60px;
+    left: -60px;
+}
+
+.c2 {
+    width: 200px;
+    height: 200px;
+    background: #ff00cc;
+    top: -60px;
+    right: -60px;
+}
+
+/* تأثير hover */
+.card:hover {
+    transform: translate(-50%, -50%) scale(1.05);
+    transition: 0.4s;
+}
+
+
+.pre{
+    color: antiquewhite;
+    font-size: 30px;
+    text-align: center;
+}
+
+#button{
+    font-size: 30px;
+    font-family: 'cario', sans-serif;
+    font-weight: bold;
+    color: gold;
+    background-color: transparent;
+}
+
+
+
+.input{
+    text-align: center;
+}
+
+
